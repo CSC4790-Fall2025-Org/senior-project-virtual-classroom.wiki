@@ -1,0 +1,7 @@
+Sprint| Date | Task Description | IC / OC | Time Spent (min)|
+| ------------- | ------------- | ------------- |------------- | ------------- |
+|1| 8/27/25  | talked with potential teammates and formed a team  | IC | 10 |
+|1| 8/29/25  | talked with teammates; discussed our ideas and decided on our idea going forward  | IC | 20 |
+|1| 8/29/25  | researched any similar products/projects  | OC | 20 |
+|1| 9/2/25  | formed team, repo, and project on github | OC | 15 |
+|1| 9/2/25  | created weekly log and wrote project abstract/description | OC | 40 |
