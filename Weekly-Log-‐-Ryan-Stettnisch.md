@@ -4,4 +4,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/29/25  | researched potential ideas for the project  | OC | 30 |
 |1| 9/2/25  | formed team, repo, and project on github  | OC | 15 |
 |1| 9/2/25 | created weekly log and wrote project abstraction/description | OC  | 35 |
+|2| 9/3/25 | team discussed and added ground rules and release 1 tasks | IC  | 20 |
 |2| 9/8/25 | met with team to begin working on required artifacts for release 1 | OC  | 90 |
