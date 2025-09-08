@@ -5,3 +5,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 1| 9/2/25 | formed team, repo, and project on github | OC | 15
 1| 9/2/25 | created weekly log and wrote project abstract | OC | 40
 2 | 9/4/25 | created release 1 tasks for Kanban Board | OC | 30
+2 | 9/5/25 | met with team to begin release 1 tasks | OC | 90
