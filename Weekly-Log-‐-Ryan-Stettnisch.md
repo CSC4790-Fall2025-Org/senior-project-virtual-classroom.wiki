@@ -6,3 +6,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 9/2/25 | created weekly log and wrote project abstraction/description | OC  | 35 |
 |2| 9/3/25 | team discussed and added ground rules and release 1 tasks | IC  | 20 |
 |2| 9/8/25 | met with team to begin working on required artifacts for release 1 | OC  | 90 |
+|2| 9/8/25 | worked on tech stack | IC | 30 |
