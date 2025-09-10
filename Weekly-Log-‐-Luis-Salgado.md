@@ -8,3 +8,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/3/25  | team discussed and added ground rules and release 1 tasks | IC | 20 |
 |2| 9/5/25  | met with team to begin working on required artifacts for release 1 | OC | 90 |
 |2| 9/8/25  | planned with team for sprint 3 and continued working on required artifacts for release 1 | IC | 35 |
+|2| 9/10/25  | assigned story point values with team and began to create demo presentation | IC | 35 |
