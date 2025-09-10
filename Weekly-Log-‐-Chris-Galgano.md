@@ -7,3 +7,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 2 | 9/4/25 | created release 1 tasks for Kanban Board | OC | 30
 2 | 9/5/25 | met with team to begin release 1 tasks | OC | 90
 2 | 9/8/25 | Worked together with team on release 1 tasks | IC | 35
+3 | 9/10/25 | Created risk mitigation page, continued to work with team on release 1 tasks | IC/OC | 60
