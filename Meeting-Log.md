@@ -4,4 +4,5 @@ Date| Attendees | Length (min) | Location | Notes |
 | 9/5/25 | All | 90 | Out of Class | Created user stories and continued release 1 tasks |
 | 9/8/25 | All | 30 | In Class | Continued release 1 tasks including scope, risk mitigation, tech stack and other tasks| 
 | 9/10/25 | All | 35 | In Class | Continued release 1 tasks including risk mitigation, assigning story points, and release 1 demo presentation| 
+| 9/11/25 | All | 20 | Out of Class | Discussed release remaining release 1 tasks and clarified individual responsibilites
 
