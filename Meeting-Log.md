@@ -5,6 +5,6 @@ Date| Attendees | Length (min) | Location | Notes |
 | 9/8/25 | All | 30 | In Class | Continued release 1 tasks including scope, risk mitigation, tech stack and other tasks| 
 | 9/10/25 | All | 35 | In Class | Continued release 1 tasks including risk mitigation, assigning story points, and release 1 demo presentation| 
 | 9/11/25 | All | 20 | Out of Class | Discussed release remaining release 1 tasks and clarified individual responsibilities
-| 9/12/25| Chris, Luis, Carlos | In Class | Finished modelstorming, worked on wireframe and other remaining release 1 tasks|
+| 9/12/25| Chris, Luis, Carlos| 45 | In Class | Finished modelstorming, worked on wireframe and other remaining release 1 tasks|
 
 
