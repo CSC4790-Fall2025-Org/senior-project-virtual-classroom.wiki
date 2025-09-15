@@ -11,5 +11,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/10/25  | assigned story point values with team and began to create demo presentation | IC | 35 |
 |3| 9/11/25  | continued working on demo presentation | OC | 20 |
 |3| 9/12/25  | completed modelstorming with Chris | IC | 45 |
-|3| 9/13/25  | touched up release 1 artifacts (such as tech stack) and consolidated all artifacts into one document | OC | 45 |
+|3| 9/13/25  | touched up release 1 artifacts (such as tech stack) and consolidated all artifacts into one document | OC | 60 |
 |3| 9/14/25  | worked on release 1 presentation | OC | 25 |
