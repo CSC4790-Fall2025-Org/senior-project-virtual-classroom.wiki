@@ -6,7 +6,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |1| 8/30/25 | finalized the team I will be working with after talking to both my potential teams  | OC  | 150 |
 |1| 9/02/25 | reviewed our team abstract  | OC  | 15 |
 |2| 9/03/25 | discussed and brainstormed team ground rules | IC  | 20 |
-|2| 9/05/25 | assigned story point values with team and began to create demo presentation and started working on feasibility on shared doc | IC  | 60 |
-|3| 9/13/25 | started working on wireframe and worked on powerpoint presentation with team | OC  | 45 |
+|3| 9/10/25 | assigned story point values with team and began to create demo presentation and started working on feasibility on shared doc | IC  | 45 |
+|3| 9/13/25 | started working on wireframe and worked on release 1 powerpoint presentation | OC  | 45 |
 |3| 9/14/25 | finished wireframe and uploaded it to the wiki | OC  | 120 |
 |4| 9/17/25 | completed release 1 peer review and retrospective | OC  | 45 |
