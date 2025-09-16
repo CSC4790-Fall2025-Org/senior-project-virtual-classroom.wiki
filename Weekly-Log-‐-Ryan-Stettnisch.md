@@ -7,4 +7,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/3/25 | team discussed and added ground rules and release 1 tasks | IC  | 20 |
 |3| 9/8/25 | met with team to begin working on required artifacts for release 1 | OC  | 90 |
 |3| 9/8/25 | worked on figuring out our tech stack | IC | 35 |
-|3| 9/10/25 | completed story points for the user stories and finished some tasks on the kanban board | IC | 35 |
+|3| 9/10/25 | completed story points for the user stories and finished some tasks on the kanban board | IC | 35 |<html>
+|3| 9/14/25 | helped complete release 1 demo artifacts | OC | 50 |
