@@ -10,4 +10,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/13/25 | started working on wireframe and worked on release 1 powerpoint presentation | OC  | 45 |
 |3| 9/14/25 | finished wireframe and uploaded it to the wiki | OC  | 120 |
 |4| 9/17/25 | completed release 1 peer review and retrospective | OC  | 45 |
-|4| 9/17/25 | read release 2 instructions and added tasks to Kanban board | OC  | 45 |
+|4| 9/19/25 | read release 2 instructions and added tasks to Kanban board | OC  | 45 |
