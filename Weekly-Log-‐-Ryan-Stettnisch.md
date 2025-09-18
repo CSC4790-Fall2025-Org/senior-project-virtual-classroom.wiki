@@ -7,5 +7,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |2| 9/3/25 | team discussed and added ground rules and release 1 tasks | IC  | 20 |
 |3| 9/8/25 | met with team to begin working on required artifacts for release 1 | OC  | 90 |
 |3| 9/8/25 | worked on figuring out our tech stack | IC | 35 |
-|3| 9/10/25 | completed story points for the user stories and finished some tasks on the kanban board | IC | 35 |<html>
-|3| 9/14/25 | helped complete release 1 demo artifacts | OC | 50 |
+|3| 9/10/25 | completed story points for the user stories and finished some tasks on the kanban board | IC | 35 |
+|4| 9/16/25 | created firebase database and invited team member to it | OC | 30 |
+|4| 9/17/25 | completed release 1 peer review and retrospective | OC | 30 |
+|4| 9/17/25 | read release 2 instructions and added tasks to Kanban board | IC | 30 |
