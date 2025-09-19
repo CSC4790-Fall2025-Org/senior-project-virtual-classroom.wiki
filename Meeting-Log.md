@@ -8,3 +8,4 @@ Date| Attendees | Length (min) | Location | Notes |
 | 9/12/25| Chris, Luis, Carlos| 45 | In Class | Finished modelstorming, worked on wireframe and other remaining release 1 tasks|
 | 9/15/25| Chris, Luis, Carlos| 40 | Out of Class | Finalized and coordinated our release 1 presentation|
 | 9/18/25| All | 90 | Out of Class | Coordinated responsibilities for sprint 4, began working on sprint 4 tasks|
+| 9/19/25| All | 15 | In Class | Updated sprint 4 progress and continued working on features|
