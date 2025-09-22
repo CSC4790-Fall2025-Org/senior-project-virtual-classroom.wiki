@@ -13,3 +13,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/12/25  | completed modelstorming with Chris | IC | 45 |
 |3| 9/13/25  | touched up release 1 artifacts (such as tech stack) and consolidated all artifacts into one document | OC | 60 |
 |3| 9/14/25  | worked on release 1 presentation | OC | 25 |
+|4| 9/15/25  | Presented Release 1 Demo | IC | 5 |
+|4| 9/17/25  | wrote release 1 retrospective and added tasks for release 2 to kanban board | IC | 35 |
+|4| 9/17/25  | met briefly with group to delegate individual tasks | OC | 20|
+|4| 9/18/25  | met as a group to discuss and work on individual tasks | OC | 120 |
+|4| 9/21/25  | worked on connection to Realtime API | OC | 60 |
