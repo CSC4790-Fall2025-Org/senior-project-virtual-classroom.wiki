@@ -10,3 +10,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 3 | 9/10/25 | Created risk mitigation page, continued to work with team on release 1 tasks | IC/OC | 60
 3 | 9/12/25 | Worked on modelstorming and other release 1 tasks | IC | 45
 3 | 9/14/25 | worked on release 1 tasks and demo presentation | OC | 60
+4 | 9/18/25 | Created skeleton of app and started sprint 4 tasks | OC | 120
