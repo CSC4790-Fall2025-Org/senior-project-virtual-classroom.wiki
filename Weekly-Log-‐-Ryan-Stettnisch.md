@@ -8,7 +8,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |3| 9/8/25 | met with team to begin working on required artifacts for release 1 | OC  | 90 |
 |3| 9/8/25 | worked on figuring out our tech stack | IC | 35 |
 |3| 9/10/25 | completed story points for the user stories and finished some tasks on the kanban board | IC | 35 |
-|4| 9/16/25 | created firebase database and invited team member to it | OC | 30 |
+|4| 9/16/25 | created firebase database and invited team members to it | OC | 30 |
 |4| 9/17/25 | completed release 1 peer review and retrospective | OC | 30 |
 |4| 9/17/25 | read release 2 instructions and added tasks to Kanban board | IC | 30 |
 |5| 9/22/25 | implemented basic functionality to connect database to frontend for the login page with firestore | OC | 60 |
