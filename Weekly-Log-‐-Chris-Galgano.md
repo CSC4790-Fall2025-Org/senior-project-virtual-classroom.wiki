@@ -13,3 +13,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 4 | 9/18/25 | Created skeleton of app and started sprint 4 tasks | OC | 120
 4 | 9/21/25 | Began working on AI integration | OC | 60
 4 | 9/22/25 | Continued AI integration and worked with team on sprint objectives | IC | 40
+4 | 9/24/25 | Added realtime API connection to home page | OC | 60
