@@ -15,7 +15,7 @@ Handling slide integration with context-aware student questions.
 Real-time multi-student classroom simulation. 
 Personalized, detailed teaching feedback beyond surface-level metrics. 
 
-* Recommendation 
+* Recommendation: 
 Teacher speaks → Speech-to-text captures input. 
 AI student agent (via LLM API) responds with realistic but constrained interactions. 
 Basic feedback metrics (e.g., length of speech, number of questions asked, pacing).
