@@ -13,5 +13,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/17/25 | read release 2 instructions and added tasks to Kanban board | IC | 30 |
 |5| 9/22/25 | implemented basic functionality to connect database to frontend for the login page with firestore | OC | 60 |
 |5| 9/26/25 | started working on storing audio files to firebase storage | IC | 35 |
-
+|6| 9/29/25 | helped troubleshooting AI connection not working when pushed to main branch | IC | 35 |
 
