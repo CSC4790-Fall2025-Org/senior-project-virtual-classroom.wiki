@@ -9,3 +9,8 @@ Date| Attendees | Length (min) | Location | Notes |
 | 9/15/25| Chris, Luis, Carlos| 40 | Out of Class | Finalized and coordinated our release 1 presentation|
 | 9/18/25| All | 120 | Out of Class | Coordinated responsibilities for sprint 4, began working on sprint 4 tasks|
 | 9/19/25| All | 15 | In Class | Updated sprint 4 progress and continued working on features|
+| 9/22/25| All | 30 | In Class | Coordinated responsibilities for sprint 5 |
+| 9/24/25| All | 30 | In Class | Began working on Sprint 5 tasks|
+| 9/25/25| All | 120 | Out of Class | Continued working on Sprint 5 tasks, finalizing AI connection, polishing UI and database connection|
+| 9/26/25| All | 30 | In Class | Coordinated responsibilities to be completed individually over weekend |
+
