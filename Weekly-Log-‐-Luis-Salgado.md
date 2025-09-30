@@ -18,3 +18,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |4| 9/17/25  | met briefly with group to delegate individual tasks | OC | 20|
 |4| 9/18/25  | met as a group to discuss and work on individual tasks | OC | 120 |
 |4| 9/21/25  | worked on connection to Realtime API | OC | 60 |
+|5| 9/22/25  | continued working on AI connection/integration | IC | 40 |
+|5| 9/24/25  | finalized and tested AI connection/integration | IC | 30 |
+|5| 9/27/25  | researched and planned for AI prompting and managing cost of AI connection | OC | 60 |
