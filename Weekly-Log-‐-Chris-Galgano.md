@@ -10,7 +10,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 3 | 9/10/25 | Created risk mitigation page, continued to work with team on release 1 tasks | IC/OC | 60
 3 | 9/12/25 | Worked on modelstorming and other release 1 tasks | IC | 45
 3 | 9/14/25 | worked on release 1 tasks and demo presentation | OC | 60
+4 | 9/15/25  | Presented Release 1 Demo | IC | 5 |
+4 | 9/17/25  | wrote and added tasks for release 2 to kanban board | IC | 35 |
 4 | 9/18/25 | Created skeleton of app and started sprint 4 tasks | OC | 120
 4 | 9/21/25 | Began working on AI integration | OC | 60
-4 | 9/22/25 | Continued AI integration and worked with team on sprint objectives | IC | 40
-4 | 9/24/25 | Added realtime API connection to home page | OC | 60
+5 | 9/22/25 | Continued AI integration and worked with team on sprint objectives | IC | 40
+5 | 9/24/25 | Added realtime API connection to home page | OC | 60
+5 | 9/27/25  | researched and planned for AI prompting and managing cost of AI connection | OC | 60 |
