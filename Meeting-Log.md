@@ -13,4 +13,8 @@ Date| Attendees | Length (min) | Location | Notes |
 | 9/24/25| All | 30 | In Class | Began working on Sprint 5 tasks|
 | 9/25/25| All | 120 | Out of Class | Continued working on Sprint 5 tasks, finalizing AI connection, polishing UI and database connection|
 | 9/26/25| All | 30 | In Class | Coordinated responsibilities to be completed individually over weekend |
+| 9/29/25| Chris, Luis, Ryan | 30 | In Class | Handled merge conflicts and tested AI connection on all members computers |
+| 10/1/25| Chris, Luis, Carlos | 40 | In Class | Updated Kanban board, discussed and began working on tasks for final stretch of release 2 |
+
+
 
