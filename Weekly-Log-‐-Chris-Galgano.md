@@ -17,3 +17,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 5 | 9/22/25 | Continued AI integration and worked with team on sprint objectives | IC | 40
 5 | 9/24/25 | Added realtime API connection to home page | OC | 60
 5 | 9/27/25  | researched and planned for AI prompting and managing cost of AI connection | OC | 60 |
+6 | 9/29/25 | Planned with team for sprint 6 and delegated tasks | IC | 35
+6 | 10/1/25 | Worked on sprint 6 tasks and ensured app ran and function on all team members devices | IC | 35
+6 | 10/3/25 | Worked on release 2 presentation and additional artifacts | OC | 75
+6 | 10/5/25 | Finished release 2 presentation and artifacts; added avatar and small UI changes to home page | OC | 120
