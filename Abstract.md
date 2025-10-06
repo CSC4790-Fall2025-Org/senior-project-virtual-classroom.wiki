@@ -1,1 +1,3 @@
-h
+Our project, The Virtual Classroom, aims to provide teachers in training with an easy, accessible, and interactive way to practice giving a lesson. Many young and inexperienced teachers are seeking ways to improve their teaching abilities, outside of the opportunities they may receive in their schooling or other teaching pathways. This project will simulate a classroom environment using voice recognition and artificial intelligence. The teacher will be able to practice their lesson while receiving real time interactions from AI-powered “students.” “Students” will respond to teachers’ prompts, ask and answer questions, and display a range of behaviors. After the mock lesson is complete, the teacher will be given a report analyzing their teaching performance and giving them areas to improve upon.
+
+*10/5 - Slightly modified wording
