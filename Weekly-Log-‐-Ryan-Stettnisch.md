@@ -14,4 +14,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/25 | implemented basic functionality to connect database to frontend for the login page with firestore | OC | 60 |
 |5| 9/26/25 | started working on storing audio files to firebase storage | IC | 35 |
 |6| 9/29/25 | helped troubleshooting AI connection not working when pushed to main branch | IC | 35 |
-
+|6| 10/5/25 | fixed login screen, create account page, and sign out page and connected it all to firebase authentication | OC | 180 |
