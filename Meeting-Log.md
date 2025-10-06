@@ -15,6 +15,7 @@ Date| Attendees | Length (min) | Location | Notes |
 | 9/26/25| All | 30 | In Class | Coordinated responsibilities to be completed individually over weekend |
 | 9/29/25| Chris, Luis, Ryan | 30 | In Class | Handled merge conflicts and tested AI connection on all members computers |
 | 10/1/25| Chris, Luis, Carlos | 40 | In Class | Updated Kanban board, discussed and began working on tasks for final stretch of release 2 |
-
+| 10/3/25| All | 60 | Continued working on development including firebase integration and API connection |
+| 10/5/25 | All | 60 | Finished Release 2 development, created and rehearsed Release 2 presentation
 
 
