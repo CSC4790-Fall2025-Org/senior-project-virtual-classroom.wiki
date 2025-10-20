@@ -17,5 +17,7 @@ Date| Attendees | Length (min) | Location | Notes |
 | 10/1/25| Chris, Luis, Carlos | 40 | In Class | Updated Kanban board, discussed and began working on tasks for final stretch of release 2 |
 | 10/3/25| All | 75 | Out of Class | Continued working on development including firebase integration and API connection |
 | 10/5/25 | All | 60 | Out of Class | Finished Release 2 development, created and rehearsed Release 2 presentation
+| 10/6/25| All | 5 | In Class | Presented release 2 demo and presentation |
+| 10/20/25| Chris, Luis, Carlos | 30 | In Class | Updated Kanban board with tasks for release 3 and sprint 8 |
 
 
