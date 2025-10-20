@@ -25,3 +25,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/1/25 | Worked on sprint 6 tasks and ensured app ran and function on all team members devices | IC | 35
 |6| 10/3/25 | Worked on release 2 presentation and additional artifacts | OC | 75
 |6| 10/5/25 | Finished release 2 presentation and artifacts; added avatar and small UI changes to home page | OC | 120
+|7| 10/6/25 | Presented release 2 demo and presentation | IC | 5
+|8| 10/20/25 | Worked on release 3 and sprint 8 panning with group members | IC | 30
