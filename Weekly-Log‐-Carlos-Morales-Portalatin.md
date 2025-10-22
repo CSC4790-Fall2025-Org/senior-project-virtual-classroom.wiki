@@ -14,3 +14,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/25 | completed the frontend code for login page | OC  | 120 |
 |5| 9/24/25 | completed the frontend code for profile page | IC  | 45 |
 |6| 10/01/25 | added submit changes button to profile page and added the classroom settings page | IC  | 45 |
+|6| 10/03/25 | worked on release 2 presentation | OC  | 45 |
+|6| 10/05/25 | finished release 2 presentation | OC  | 45 |
+|7| 10/10/25 | completed peer-evaluation  | OC  | 45 |
+|8| 10/20/25 | finalized release 3 planning  | IC  | 45 |
+|8| 10/22/25 | assigned kanban board tasks to each team member and began working on those tasks | IC  | 45 |
