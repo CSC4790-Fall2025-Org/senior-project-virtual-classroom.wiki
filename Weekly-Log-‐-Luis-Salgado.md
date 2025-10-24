@@ -29,4 +29,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/20/25 | Worked on release 3 and sprint 8 panning with group members | IC | 30
 |8| 10/22/25 | Helped assign tasks to specific team members and began working on my respective tasks | IC | 30
 |8| 10/23/25 | Met with group and worked on sprint 8 tasks | OC | 120
-|8| 10/24/25 | Continued working on sprint 8 tasks, specifically adding more than one agent and AI prompting | IC | 40
+|8| 10/24/25 | Continued working on sprint 8 tasks, specifically adding more than one agent and AI prompting | IC | 35
