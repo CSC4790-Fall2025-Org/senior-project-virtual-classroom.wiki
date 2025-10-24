@@ -20,5 +20,8 @@ Date| Attendees | Length (min) | Location | Notes |
 | 10/6/25| All | 5 | In Class | Presented release 2 demo and presentation |
 | 10/20/25| Chris, Luis, Carlos | 30 | In Class | Updated Kanban board with tasks for release 3 and sprint 8 |
 | 10/22/25| All | 30 | In Class | Assigned sprint 8 tasks to specific team members and began working on respective tasks |
+| 10/23/25| All | 120 | Out of Class | Continued working on sprint 8 tasks |
+| 10/24/25| All | 40 | In Class | Finalized team member responsibilities for the weekend, and continued working on sprint 8 tasks |
+
 
 
