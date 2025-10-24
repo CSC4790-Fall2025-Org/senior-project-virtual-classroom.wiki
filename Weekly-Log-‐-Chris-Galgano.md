@@ -22,3 +22,12 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 6 | 10/3/25 | Worked on release 2 artifacts and more detailed AI prompt | OC | 75
 6 | 10/4/25 | Finished UI improvements to home page | OC | 60 |
 6 | 10/5/25 | Small UI changes, finished and practiced release 2 presentation | OC | 120
+7 | 10/6/25 | Presented release 2 demo | IC | 10
+8 | 10/20/25 | Worked on release 3 and sprint 8 panning with group members | IC | 30
+8 | 10/22/25 | Helped assign tasks to specific team members and began working on my respective tasks | IC | 30
+8 | 10/23/25 | Group meeting to work on sprint 8 tasks | OC | 120
+8 | 10/24/25 | Worked on creating lesson audio recording | IC | 35
+
+
+
+
