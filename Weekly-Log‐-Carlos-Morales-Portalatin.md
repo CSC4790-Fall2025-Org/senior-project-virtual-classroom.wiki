@@ -19,4 +19,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |7| 10/10/25 | completed peer-evaluation  | OC  | 45 |
 |8| 10/20/25 | finalized release 3 planning  | IC  | 45 |
 |8| 10/22/25 | assigned kanban board tasks to each team member and began working on those tasks | IC  | 45 |
-|8| 10/22/25 | worked on teacher audio transcription in preparation for creating teaching report and created homepage design | OC  | 160 |
+|8| 10/26/25 | worked on teacher audio transcription in preparation for creating teaching report and created homepage design | OC  | 160 |
