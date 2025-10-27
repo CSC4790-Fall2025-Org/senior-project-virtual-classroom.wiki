@@ -22,6 +22,8 @@ Date| Attendees | Length (min) | Location | Notes |
 | 10/22/25| All | 30 | In Class | Assigned sprint 8 tasks to specific team members and began working on respective tasks |
 | 10/23/25| All | 120 | Out of Class | Continued working on sprint 8 tasks |
 | 10/24/25| All | 35 | In Class | Finalized team member responsibilities for the weekend, and continued working on sprint 8 tasks |
+| 10/27/25| All | 45 | In Class | Buddy team demo, sprint 8 retrospective, sprint 9 planning |
+
 
 
 
