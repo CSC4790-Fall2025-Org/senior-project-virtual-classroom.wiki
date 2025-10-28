@@ -17,3 +17,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |6| 10/5/25 | fixed login screen, create account page, and sign out page and connected it all to firebase authentication | OC | 180 |
 |6| 10/8/25 | completed sprint 2 self/peer evaluation and started planning for release 3 | IC | 35 |
 |6| 10/22/25 | planned out our next sprint and assigned tasks for each person | IC | 35 |
+|6| 10/27/25 | connected profile information to the backend and fixed UI changes for the page | OC | 120 |
