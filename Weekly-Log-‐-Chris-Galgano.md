@@ -27,6 +27,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 8 | 10/22/25 | Helped assign tasks to specific team members and began working on my respective tasks | IC | 30
 8 | 10/23/25 | Group meeting to work on sprint 8 tasks | OC | 120
 8 | 10/24/25 | Worked on creating lesson audio recording | IC | 35
+8 | 10/26/25 | Worked on storing audio recording and UI updates | OC | 90
+9 | 10/27/25 | Presented to buddy team, did sprint 8 retrospective, and planned for sprint 9 with group | IC | 45
+9 | 10/29/25 | Worked on sending user recording to OpenAI API for report generation | IC | 30 | 
 
 
 
