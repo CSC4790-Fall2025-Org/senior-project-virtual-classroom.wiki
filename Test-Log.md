@@ -1,4 +1,4 @@
-Test ID | Test Scenario | Date | Outcome | 
+Test ID | Test Scenario | Date | Outcome |
 | -- | -- | -- |-- | --|
 | 1 | Login | 10/31/25 |
 | 2 | Logout | 10/31/25 |
