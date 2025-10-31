@@ -33,3 +33,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |8| 10/26/25 | Worked on creating multiple agents and trying various methods to get them to speak at different times | OC | 90
 |9| 10/27/25 | Presented to buddy team, did sprint 8 retrospective, and planned for sprint 9 with group | IC | 45
 |9| 10/29/25 | Created test log and worked on sprint 9 tasks | IC | 40
+|9| 10/31/25 | Updated test log and worked on varying grade levels of students | IC | 40
