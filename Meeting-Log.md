@@ -24,6 +24,7 @@ Date| Attendees | Length (min) | Location | Notes |
 | 10/24/25| All | 35 | In Class | Finalized team member responsibilities for the weekend, and continued working on sprint 8 tasks |
 | 10/27/25| All | 45 | In Class | Buddy team demo, sprint 8 retrospective, sprint 9 planning |
 | 10/29/25| Chris, Luis, Ryan | 40 | In Class | Worked on sprint 9 tasks and discussed test scenarios |
+| 10/31/25 | Chris and Luis | 40 | In Class | Tested application and updated test log, continued working on sprint 9 |
 
 
 
