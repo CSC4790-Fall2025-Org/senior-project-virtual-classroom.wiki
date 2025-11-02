@@ -30,7 +30,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 8 | 10/26/25 | Worked on storing audio recording and UI updates | OC | 90
 9 | 10/27/25 | Presented to buddy team, did sprint 8 retrospective, and planned for sprint 9 with group | IC | 45
 9 | 10/29/25 | Worked on sending user recording to OpenAI API for report generation | IC | 30 | 
-
-
+9 | 11/2/25 | Added AI report generation from recording | OC | 120 |
 
 
