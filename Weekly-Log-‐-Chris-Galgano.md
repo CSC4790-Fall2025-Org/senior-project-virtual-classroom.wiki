@@ -31,6 +31,8 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 9 | 10/27/25 | Presented to buddy team, did sprint 8 retrospective, and planned for sprint 9 with group | IC | 45
 9 | 10/29/25 | Worked on sending user recording to OpenAI API for report generation | IC | 30 | 
 9 | 11/2/25 | Added AI report generation from recording | OC | 120 |
+10 | 11/3/25 | Tested AI report generation | OC | 30 |
+10 | 11/5/25 | Improved AI report generation and worked on poster ideas | IC | 40|
 
 
 
