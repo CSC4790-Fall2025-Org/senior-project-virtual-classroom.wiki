@@ -26,5 +26,8 @@ Date| Attendees | Length (min) | Location | Notes |
 | 10/29/25| Chris, Luis, Ryan | 40 | In Class | Worked on sprint 9 tasks and discussed test scenarios |
 | 10/31/25 | Chris and Luis | 40 | In Class | Tested application and updated test log, continued working on sprint 9 |
 | 11/5/25 | Chris, Carlos, Ryan | 40 | In Class | Continued working on sprint 9 tasks, discussed poster ideas | 
+| 11/6/25| All | 90 | Out of Class | Worked on individual tasks and collaborated on Release 3 artifacts |
+| 11/7/25| All | 35 | In Class | Worked on individual tasks for end of sprint 10 |
+| 11/10/25| All | 45 | In Class | Sprint 10 retrospective, sprint 11 planning, Release 3 presentation |
 
 
