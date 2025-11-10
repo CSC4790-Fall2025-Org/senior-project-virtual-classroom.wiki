@@ -35,3 +35,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/29/25 | Created test log and worked on sprint 9 tasks | IC | 40
 |9| 10/31/25 | Updated test log and worked on varying grade levels of students | IC | 40
 |9| 11/2/25 | Had super busy weekend (communicated this with team); got as much work done on sprint 9 as possible | OC | 30
+|10| 11/3/25 | Worked with team and planned for sprint 10 | IC | 30
+|10| 11/6/25 | Met with team to begin some of the final Release 3 artifacts | OC | 90
+|10| 11/7/25 | Worked on individual tasks for the sprint | IC | 30
+|10| 11/9/25 | Finished creating ability to modify the age/grade level of the AI student | OC | 90
