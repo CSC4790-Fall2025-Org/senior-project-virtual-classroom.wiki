@@ -19,4 +19,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |7| 10/22/25 | planned out our next sprint and assigned tasks for each person | IC | 35 |
 |8| 10/27/25 | connected profile information to the backend and fixed UI changes for the page | OC | 120 |
 |8| 10/29/25 | fixed recording page to require authentication before recording | IC | 35 |
+|9| 11/5/25 | added pause, stop, and save buttons to the recording page | OC | 150 |
+|9| 11/9/25 | added saved lessons page to profile to showcase saved audio lessons, transcripts, and reports | OC | 180 |
 
