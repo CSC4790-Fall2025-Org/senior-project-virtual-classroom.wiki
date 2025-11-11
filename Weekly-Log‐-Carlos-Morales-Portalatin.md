@@ -24,3 +24,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |9| 10/31/25 | worked on sprint 9 tasks, specifically the website design and transcript reporting | OC  | 60 |
 |10| 11/03/25 | worked on sprint 10 retrospective and discussed sprint 10 tasks | IC  | 45 |
 |10| 11/07/25 | continued adding features to the setting/profile page | IC  | 45 |
+|11| 10/27/25 | worked on sprint 10 retrospective and discussed sprint 11 tasks | IC  | 45 |
+|11| 11/10/25 | worked on trying to convert AI response into transcript form | OC  | 160 |
