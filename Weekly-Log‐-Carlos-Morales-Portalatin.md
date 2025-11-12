@@ -26,3 +26,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/07/25 | continued adding features to the setting/profile page | IC  | 45 |
 |11| 10/27/25 | worked on sprint 10 retrospective and discussed sprint 11 tasks | IC  | 45 |
 |11| 11/10/25 | worked on trying to convert AI response into transcript form | OC  | 160 |
+|11| 11/12/25 | worked on trying to convert AI response into transcript form | IC  | 30 |
