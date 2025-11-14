@@ -11,3 +11,5 @@ Test ID | Test Scenario | 10/27/25 | 10/29/25 | 10/31/25 | 11/07/25 | 11/10/25
 9 | Recording of Audio File Saved to Database |   |   |   | Pass | Pass
 10 | Transcript of Audio Saved |   |   |   | Pass | Pass
 11 | Modifying Student’s Grade Level |   |   |   |   | Pass
+12 | Modifying Response Language |   |   |   |   | |
+13 | Lessons stored in profile |   |   |   |   | |
