@@ -33,6 +33,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 9 | 11/2/25 | Added AI report generation from recording | OC | 120 |
 10 | 11/3/25 | Tested AI report generation | OC | 30 |
 10 | 11/5/25 | Improved AI report generation and worked on poster ideas | IC | 40|
-
-
-
+10 | 11/6/25 | Worked on individual tasks and collaborated on Release 3 artifacts | OC | 90
+10 | 11/7/25 | sprint 10 tasks | IC | 35
+11 | 11/10/25 | Sprint 10 retrospective, sprint 11 planning, Release 3 presentation | IC | 40
+11 | 11/12/25 | poster sketch, sprint 11 features | IC | 45
+11 | 11/13/25 | Finalized website design and styling | OC | 60
+11 | 11/14/25 | finalizing release 3 code, discussed presentation| IC | 45 |
