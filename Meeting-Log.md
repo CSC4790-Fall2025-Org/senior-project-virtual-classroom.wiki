@@ -30,4 +30,5 @@ Date| Attendees | Length (min) | Location | Notes |
 | 11/7/25| All | 35 | In Class | Worked on individual tasks for end of sprint 10 |
 | 11/10/25| All | 45 | In Class | Sprint 10 retrospective, sprint 11 planning, Release 3 presentation |
 | 11/12/25 | Chris and Ryan | 45 | In Class | Release 3 Presentation, poster sketch, finalizing app features |
+| 11/14/25| Chris, Luis, Carlos | 35 | In Class | Began finalizing release 3 code and other artifacts |
 
