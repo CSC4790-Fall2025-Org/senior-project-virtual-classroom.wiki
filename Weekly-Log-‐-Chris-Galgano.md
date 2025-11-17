@@ -39,3 +39,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 11 | 11/12/25 | poster sketch, sprint 11 features | IC | 45
 11 | 11/13/25 | Finalized website design and styling | OC | 60
 11 | 11/14/25 | finalizing release 3 code, discussed presentation| IC | 45 |
+11 | 11/16/25 | finalized poster draft, prepared release 3 presentation | OC | 120
