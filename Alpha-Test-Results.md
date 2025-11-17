@@ -32,20 +32,22 @@
 
 **Testing Date:** 11/12/25
 
-**Time Tested:** 1 hour
+**Time Tested:** 45 minutes
 
-**Tester Feedback:** As Alex was the most knowledgeable of our testers on the use of functionality of AI, we had him focus on testing the Realtime API connection, recording, transcription, and report generation. In all of his testing, he found the API connection successful in all cases. The recording and transcription was also fully functional. He enjoyed the generated reports and thought they were very intuitive.  
-Addressing the Feedback:
-We will add automatic retry for ephemeral key requests and enhance error handling to provide clearer feedback when the session connection fails.
+**Tester Feedback:** As Alex was the most knowledgeable of our testers on the use of functionality of AI, we had him focus on testing the Realtime API connection, recording, transcription, and report generation. In all of his testing, he found the API connection successful in all cases. The recording and transcription was also fully functional. He enjoyed the generated reports and thought they were very intuitive. Alex mentioned that the UI was a bit too zoomed in and required scrolling to see everything on the opening page.
+
+**Addressing the Feedback:** We have already updated the UI to be more zoomed out and to just look cleaner and more appealing in general. The color is now a lighter green and easier on the eyes as well.
 
 ---
 
-###Tester 4: Rhonda S.
+### Tester 4: Rhonda S.
 
-About Tester: Maria is a parent with no teaching or AI experience. She tested the application from the perspective of a non-technical user.
-Testing Date: 11/13/25
-Time Tested: 45 minutes
-Tester Feedback:
-Maria appreciated the clean design and found the avatar and session indicators visually helpful. However, she was unsure when the AI was listening or processing and found the pause/resume buttons slightly confusing. She also had minor difficulty navigating the transcript and report panels. Maria suggested adding hover tooltips or short guide pop-ups to explain controls and workflows, as well as a confirmation prompt before saving lessons.
-Addressing the Feedback:
-We will implement tooltips for recording controls, clearer session state indicators, and a save confirmation dialog to improve usability for non-technical users.
+**About Tester:** Rhonda is a parent of students with no teaching or AI experience. She was chosen as to be an alpha tester from the perspective of a non-technical user.
+
+**Testing Date:** 11/14/25
+
+**Time Tested:** 1 hour
+
+**Tester Feedback:** Rhonda appreciated the overall clean and basic design of the application. She liked the avatar for representing the student and found the visual pulse to be helpful in being able to determine whether or not the AI session was active. Rhonda, though, was still a bit unsure when the AI was listening and/or processing, and she found the pause and resume buttons slightly confusing. 
+
+**Addressing the Feedback:** In our remaining time, we will potentially implement certain tips for recording controls when you hover over the various buttons. We will also aim to create clearer session state indicators, including but not limited to the modification of the visual pulse as mentioned in Tester 1's feedback.
