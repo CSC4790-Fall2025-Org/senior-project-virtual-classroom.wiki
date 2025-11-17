@@ -27,3 +27,4 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 10/27/25 | worked on sprint 10 retrospective and discussed sprint 11 tasks | IC  | 45 |
 |11| 11/10/25 | worked on trying to convert AI response into transcript form | OC  | 160 |
 |11| 11/12/25 | worked on trying to convert AI response into transcript form | IC  | 30 |
+|11| 11/16/25 | release 3 presentation material such as draft poster and screenshots of full working path | OC  | 45 |
