@@ -3,11 +3,12 @@
 **About Tester:** Jhonny is a student at Villanova studying Education with a concentration in Biology, and he is an aspiring high school teacher
 
 **Testing Date:** 11/9/25
+
 **Time Tested:** 1 hour
-**Tester Feedback:**
-Jhonny thought the AI student responses were fairly realistic based on the different grade levels you are able to choose from. He thought the user interface was clean and easy to use and navigate. Jhonny liked how there was a visual pulse around the avatar once it was connected; however, he believed it might be better if the visual pulse only activated when the AI student was actually speaking or interacting with the user. Jhonny also believes it would be really nice if we were able to successfully implement multiple students.
-**Addressing the Feedback:**
-We will look into only having the visual pulse activate when the AI student is responding. We will also continue working on connecting multiple AI students at the same time.
+
+**Tester Feedback:** Jhonny thought the AI student responses were fairly realistic based on the different grade levels you are able to choose from. He thought the user interface was clean and easy to use and navigate. Jhonny liked how there was a visual pulse around the avatar once it was connected; however, he believed it might be better if the visual pulse only activated when the AI student was actually speaking or interacting with the user. Jhonny also believes it would be really nice if we were able to successfully implement multiple students.
+
+**Addressing the Feedback:** We will look into only having the visual pulse activate when the AI student is responding. We will also continue working on connecting multiple AI students at the same time.
 
 ---
 
