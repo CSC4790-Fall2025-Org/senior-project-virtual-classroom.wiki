@@ -20,4 +20,4 @@
 <img width="1440" height="900" alt="Screenshot 2025-11-17 at 12 01 07 AM" src="https://github.com/user-attachments/assets/ade40c7e-721d-49ff-83a5-9a0ac22d812d" />
 <img width="1440" height="900" alt="Screenshot 2025-11-17 at 12 03 30 AM" src="https://github.com/user-attachments/assets/a19e76ea-b347-476e-8ca9-d1c8fec6b168" />
 <img width="1440" height="900" alt="Screenshot 2025-11-17 at 12 03 58 AM" src="https://github.com/user-attachments/assets/1c05282f-e28e-42f5-867e-7f2523072560" />
-<img width="1440" height="900" alt="Screenshot 2025-11-16 at 11 56 42 PM" src="https://github.com/user-attachments/assets/b5a07b02-81dc-4d8a-bf7c-03766bb5f6af" />
+
