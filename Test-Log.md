@@ -8,8 +8,8 @@ Test ID | Test Scenario | 10/27/25 | 10/29/25 | 10/31/25 | 11/03/25 | 11/07/25 |
 6 | User Information Saved | NT | Pass | Pass | Pass | Pass | Pass | Pass | Pass
 7 | Teaching Report Generated | NT | NT | NT | Pass | Pass | Pass | Pass | Pass
 8 | Multiple AI Agents Created | Pass | Pass | Pass | NT | NT | NT | NT | NT
-9 | Recording of Audio File Saved to Database | NT | NT | NT | Pass | Pass | Pass | Pass | Pass
-10 | Transcript of Audio Saved | NT | NT | NT | Pass | Pass | Pass | Pass | Pass
+9 | Recording of Audio File Saved to Database | NT | NT | NT | NT | NT | Fail | Fail | Fail
+10 | Transcript of Audio Saved | NT | NT | NT | NT | NT | Fail | Fail | Fail
 11 | Modifying Student’s Grade Level | NT | NT | NT | NT | Pass | Pass | Pass | Pass
 12 | Modifying Response Language | NT | NT | NT | NT | NT | Pass | Pass | Pass
 
