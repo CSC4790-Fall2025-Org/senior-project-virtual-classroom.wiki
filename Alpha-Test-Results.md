@@ -26,13 +26,15 @@
 
 ---
 
-###Tester 3: Alex Edmonds
+### Tester 3: Alex Edmonds
 
-About Tester: Alex is a student in Computer Engineering with experience working with AI and real-time systems.
-Testing Date: 11/12/25
-Time Tested: 1 hour
-Tester Feedback:
-Alex tested the technical performance of the application, focusing on the Realtime API connection, recording, transcription, and report generation. He observed that the system was generally responsive but occasionally experienced ephemeral key failures, preventing sessions from starting and producing console errors. He suggested implementing retry logic for ephemeral key requests and improving error messaging when session connections fail.
+**About Tester:** Alex is a Villanova student in Computer Engineering with some experience working with AI and real-time systems.
+
+**Testing Date:** 11/12/25
+
+**Time Tested:** 1 hour
+
+**Tester Feedback:** As Alex was the most knowledgeable of our testers on the use of functionality of AI, we had him focus on testing the Realtime API connection, recording, transcription, and report generation. In all of his testing, he found the API connection successful in all cases. The recording and transcription was also fully functional. He enjoyed the generated reports and thought they were very intuitive.  
 Addressing the Feedback:
 We will add automatic retry for ephemeral key requests and enhance error handling to provide clearer feedback when the session connection fails.
 
