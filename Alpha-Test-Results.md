@@ -22,7 +22,7 @@
 
 **Tester Feedback:** Alfonso thought that the AI student responses were grade-appropriate, specifically for the Middle school and High school levels that he focused on testing. In terms of constructive feedback, he noted that the AI occasionally struggled with some of the Spanish phrases he was using. Alfonso also told us to consider the potential for bilingual interactions if we were looking for the experience to be more immersive. 
 
-**Addressing the Feedback:**Even though we are a bit limited by the capabilities of the AI, we will attempt to refine the prompting/instructions to account for bilingual or other language-influenced responses.
+**Addressing the Feedback:** Even though we are a bit limited by the capabilities of the AI, we will attempt to refine the prompting/instructions to account for bilingual or other language-influenced responses.
 
 ---
 
