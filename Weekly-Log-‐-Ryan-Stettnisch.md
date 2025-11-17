@@ -14,11 +14,14 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |5| 9/22/25 | implemented basic functionality to connect database to frontend for the login page with firestore | OC | 60 |
 |5| 9/26/25 | started working on storing audio files to firebase storage | IC | 35 |
 |6| 9/29/25 | helped troubleshooting AI connection not working when pushed to main branch | IC | 35 |
-|6| 10/5/25 | fixed login screen, create account page, and sign out page and connected it all to firebase authentication | OC | 180 |
-|6| 10/8/25 | completed sprint 2 self/peer evaluation and started planning for release 3 | IC | 35 |
-|7| 10/22/25 | planned out our next sprint and assigned tasks for each person | IC | 35 |
-|8| 10/27/25 | connected profile information to the backend and fixed UI changes for the page | OC | 120 |
-|8| 10/29/25 | fixed recording page to require authentication before recording | IC | 35 |
-|9| 11/5/25 | added pause, stop, and save buttons to the recording page | OC | 150 |
-|9| 11/9/25 | added saved lessons page to profile to showcase saved audio lessons, transcripts, and reports | OC | 180 |
+|7| 10/5/25 | fixed login screen, create account page, and sign out page and connected it all to firebase authentication | OC | 180 |
+|7| 10/8/25 | completed sprint 2 self/peer evaluation and started planning for release 3 | IC | 35 |
+|8| 10/22/25 | planned out our next sprint and assigned tasks for each person | IC | 35 |
+|9| 10/27/25 | connected profile information to the backend and fixed UI changes for the page | OC | 120 |
+|9| 10/29/25 | fixed recording page to require authentication before recording | IC | 35 |
+|10| 11/5/25 | added pause, stop, and save buttons to the recording page | OC | 150 |
+|10| 11/9/25 | added saved lessons page to profile to showcase saved audio lessons, transcripts, and reports | OC | 180 |
+|11| 11/12/25 | worked on adding functionality for transcripts and reports to be saved to firestore | OC | 150 |
+|11| 11/14/25 | added the ability for audio files to now be stored on firebase storage and be deleted on the profile page | OC | 120 |
+|11| 11/16/25 | worked on release 3 presentation and other related tasks for completing release 3 | OC | 180 |
 
