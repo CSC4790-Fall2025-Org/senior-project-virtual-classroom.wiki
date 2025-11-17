@@ -12,17 +12,21 @@
 
 ---
 
-Tester 2: Alfonso S.
+### Tester 2: Alfonso S.
 
-About Tester: Alfonso is a middle school math teacher and bilingual in English and Spanish. He has years of classroom experience and teaches grades 6–8.
-Testing Date: 11/10/25
-Time Tested: 2 hours
-Tester Feedback:
-Alfonso found that the AI student responses were grade-appropriate and conversational, especially for Middle school and High school levels. He noted that while the AI performed well in English, it occasionally struggled to interpret questions with Spanish-influenced phrasing, which sometimes led to minor inconsistencies in math problem explanations. Alfonso also suggested that a language preference setting could help simulate bilingual classroom interactions more accurately.
-Addressing the Feedback:
-We will refine the AI instructions to account for bilingual or culturally influenced responses and consider adding a language preference option for the AI student.
+**About Tester:** Alfonso is a middle school math teacher in California, and he is bilingual in English and Spanish. He has years of classroom experience and teaches grades 6–8.
 
-Tester 3: Alex Edmonds
+**Testing Date:** 11/10/25
+
+**Time Tested:** 2 hours
+
+**Tester Feedback:** Alfonso thought that the AI student responses were grade-appropriate, specifically for the Middle school and High school levels that he focused on testing. In terms of constructive feedback, he noted that the AI occasionally struggled with some of the Spanish phrases he was using. Alfonso also told us to consider the potential for bilingual interactions if we were looking for the experience to be more immersive. 
+
+**Addressing the Feedback:**Even though we are a bit limited by the capabilities of the AI, we will attempt to refine the prompting/instructions to account for bilingual or other language-influenced responses.
+
+---
+
+###Tester 3: Alex Edmonds
 
 About Tester: Alex is a student in Computer Engineering with experience working with AI and real-time systems.
 Testing Date: 11/12/25
@@ -32,7 +36,9 @@ Alex tested the technical performance of the application, focusing on the Realti
 Addressing the Feedback:
 We will add automatic retry for ephemeral key requests and enhance error handling to provide clearer feedback when the session connection fails.
 
-Tester 4: Maria S.
+---
+
+###Tester 4: Rhonda S.
 
 About Tester: Maria is a parent with no teaching or AI experience. She tested the application from the perspective of a non-technical user.
 Testing Date: 11/13/25
