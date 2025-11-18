@@ -39,6 +39,7 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |10| 11/6/25 | Met with team to begin some of the final Release 3 artifacts | OC | 90
 |10| 11/7/25 | Worked on individual tasks for the sprint | IC | 30
 |10| 11/9/25 | Finished creating ability to modify the age/grade level of the AI student | OC | 90
+|11| 11/9/25-11/14 | Conducted alpha testing | OC | 240
 |11| 11/10/25 | Worked with team, updated Kanban board, and planned for sprint 11 and the Release 3 presentation | IC | 30
 |11| 11/14/25 | Worked with team on release 3 code and artifacts | IC | 35
 |11| 11/15/25 | Continued working on release 3 artifacts | OC | 60
