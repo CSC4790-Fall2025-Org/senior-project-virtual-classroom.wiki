@@ -33,5 +33,8 @@ Date| Attendees | Length (min) | Location | Notes |
 | 11/14/25| Chris, Luis, Carlos | 35 | In Class | Began finalizing release 3 code and other artifacts |
 | 11/15/25| All | 60 | Out of Class | Met to continue working on release 3 presentation and artifacts
 | 11/16/25| All | 120 | Out of Class | Finalized release 3 presentation and artifacts
+| 11/17/25| All | 8 | In Class | Presented release 3 demo and presentation |
+| 11/19/25| All | 20 | In Class | Release 3 retrospective and sprint 12 planning |
+
 
 
