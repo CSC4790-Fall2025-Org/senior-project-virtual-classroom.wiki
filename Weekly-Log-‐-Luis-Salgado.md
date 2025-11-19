@@ -44,6 +44,9 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/14/25 | Worked with team on release 3 code and artifacts | IC | 35
 |11| 11/15/25 | Continued working on release 3 artifacts | OC | 60
 |11| 11/16/25 | Finished up release 3 artifacts and presentation | OC | 120
+|11| 11/17/25 | Presented release 3 presentation with team | IC | 8
+|12| 11/19/25 | Release 3 retrospective and sprint 12 planning with team | IC | 20
+
 
 
 
