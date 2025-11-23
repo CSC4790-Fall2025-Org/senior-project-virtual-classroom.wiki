@@ -24,4 +24,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/12/25 | worked on adding functionality for transcripts and reports to be saved to firestore | OC | 150 |
 |11| 11/14/25 | added the ability for audio files to now be stored on firebase storage and be deleted on the profile page | OC | 120 |
 |11| 11/16/25 | worked on release 3 presentation and other related tasks for completing release 3 | OC | 180 |
+|11| 11/17/25 | release 3 presentation | IC | 10 |
+|12| 11/19/25 | release 3 retrospective and sprint 12 planning | IC | 35 |
 
