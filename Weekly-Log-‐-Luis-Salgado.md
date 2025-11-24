@@ -46,6 +46,10 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/16/25 | Finished up release 3 artifacts and presentation | OC | 120
 |11| 11/17/25 | Presented release 3 presentation with team | IC | 8
 |12| 11/19/25 | Release 3 retrospective and sprint 12 planning with team | IC | 20
+|12| 11/21/25 | Worked on final deliverables with team | IC | 30
+|12| 11/22/25 | Worked a bit on final deliverables and feature for multiple AI students | OC | 60
+
+
 
 
 
