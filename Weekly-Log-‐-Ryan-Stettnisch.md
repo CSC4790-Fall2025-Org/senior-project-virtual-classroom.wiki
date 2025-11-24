@@ -26,4 +26,5 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 |11| 11/16/25 | worked on release 3 presentation and other related tasks for completing release 3 | OC | 180 |
 |11| 11/17/25 | release 3 presentation | IC | 10 |
 |12| 11/19/25 | release 3 retrospective and sprint 12 planning | IC | 35 |
+|12| 11/24/25 | worked on final release deliverables | OC | 80 |
 
