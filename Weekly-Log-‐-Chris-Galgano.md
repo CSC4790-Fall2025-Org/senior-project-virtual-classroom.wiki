@@ -42,4 +42,6 @@ Sprint| Date | Task Description | IC / OC | Time Spent (min)|
 11 | 11/16/25 | finalized poster draft, prepared release 3 presentation | OC | 120
 11 | 11/17/25 | Release 3 presentation | IC | 10
 12 | 11/19/25 | Release 3 retrospective and sprint 12 planning | IC | 30
-
+12 | 11/21/25 | Worked on final presentation | IC/OC | 60
+12 | 11/24/25 | Continued working on final tasks | OC | 60 |
+12 | 11/30/25 | Finalized poster design and other deliverables | OC | 120 
