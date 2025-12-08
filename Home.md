@@ -79,7 +79,7 @@ Another code snippet that is important is the Venmo link generation:
 ## 9.1 Reflection
 - What went well: As a whole, we believe this project was very successful. In the beginning, we had a lot of ideas and didn't know how far we would get, but we are ultimately satisfied with the working software we were able to produce this semester. We worked well as a team and had good communication whether over text messaging or in person. The work was split well, and everyone got quality work done on time. 
 - What could be improved for a future project: Although we got our work done by deadlines, there were times where we could have spaced out our work better. On some occasions, we left too much work to be done closer to the end of deadlines, leaving us rushing to complete tasks more than we would have needed to if we had simply frontloaded our tasks.
-- What "lessons learned" will you carry forward with you from this experience: We learned how to work as a team and how to plan and get work done with strict deadlines. Additionally, we learned how to communicate well and divide our work so we could all contribute evenly. Another important lesson that we learned is to try and not push back our work until the last day, but rather work in increments every day.
+- What "lessons learned" will you carry forward with you from this experience: We learned how to work as a team and how to plan and get work done with strict deadlines. Additionally, we learned how to communicate well and divide our work so we could all contribute evenly. Another important lesson that we learned is to try and not push back our work until the end of a deadline, but rather work in increments every day.
 
 ## 9.2 Curriculum
 - Which topics were most useful for your senior project: 
