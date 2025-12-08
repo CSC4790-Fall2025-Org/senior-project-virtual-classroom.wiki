@@ -77,13 +77,13 @@ Another code snippet that is important is the Venmo link generation:
 
 # 9. Project Retrospective
 ## 9.1 Reflection
-- What went well: ...
-- What could be improved for a future project: ...
-- What "lessons learned" will you carry forward with you from this experience: ...
+- What went well: As a whole, we believe this project was very successful. In the beginning, we had a lot of ideas and didn't know how far we would get, but we are ultimately satisfied with the working software we were able to produce this semester. We worked well as a team and had good communication whether over text messaging or in person. The work was split well, and everyone got quality work done on time. 
+- What could be improved for a future project: Although we got our work done by deadlines, there were times where we could have spaced out or work better. On some occasions, we left too much work to be done closer to the end of deadlines, leaving us rushing to complete tasks more than we would have needed to if we had simply frontloaded our tasks.
+- What "lessons learned" will you carry forward with you from this experience: 
 
 ## 9.2 Curriculum
-- Which topics were most useful for your senior project: ...
-- Are there any additional topics you recommend for inclusion in the course: ... 
+- Which topics were most useful for your senior project: 
+- Are there any additional topics you recommend for inclusion in the course: 
 
 ## 9.3 Advice
-- ...
+- I think a lot of people will give the advice to manage your time wisely and to communicate effectively with your teammates, which are both good points, but our main piece of advice is to take advantage of the creative freedom you are given in this course. Our project was so much more enjoyable because the topic of our project was something we found interesting, something that was meaningful. Because of this, we were a lot more committed and dedicated to putting the work in and producing a successful project.
