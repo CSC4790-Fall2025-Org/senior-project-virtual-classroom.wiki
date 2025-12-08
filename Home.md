@@ -43,7 +43,7 @@ https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92
 
 # 6. Implementation
 ## 6.1 Development Environment
-[Tech Stack]...
+React, CSS Tailwing, Chatgpt API,Firebase
 
 ## 6.2 Implementation Challenges
 ...
