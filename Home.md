@@ -3,7 +3,7 @@
 Our project, The Virtual Classroom, aims to provide teachers in training with an easy, accessible, and interactive way to practice giving a lesson. Many young and inexperienced teachers are seeking ways to improve their teaching abilities, outside of the opportunities they may receive in their schooling or other teaching pathways. This project simulates a classroom environment using voice recognition and artificial intelligence. The teacher is able to practice their lesson while receiving real time interactions from an AI-powered "student." This student responds to teachers’ prompts and asks and answers questions. The student's behavior and speech adjust based on the user-selected grade level and language, offering flexible and diverse practice scenarios. After the mock lesson is complete, a transcript is created and the teacher is provided with an AI-generated report analyzing their teaching performance and giving them areas to improve upon.
 
 ## 1.2 Final Poster
-[<img width="434" height="576" alt="Screenshot 2025-12-08 at 12 29 08 PM" src="https://github.com/user-attachments/assets/48633a2d-8d8e-4d84-80a3-5fead26aad95" />](https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/poster/TheVirtualClassroom_Poster.jpg)
+https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/poster/TheVirtualClassroom_Poster.jpg
 
 ## 1.3 Lightning Talk
 https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/lightning-talk/TheVirtualClassroom_LightningTalk.pptx
