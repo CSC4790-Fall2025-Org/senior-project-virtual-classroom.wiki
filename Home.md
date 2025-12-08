@@ -43,8 +43,8 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
 
 # 6. Implementation
 ## 6.1 Development Environment
-React, CSS Tailwing, Chatgpt API,Firebase
-
+React, Tailwind CSS , Chatgpt API,Firebase
+<img width="165" height="165" alt="Screenshot 2025-12-08 at 12 34 43 PM" src="https://github.com/user-attachments/assets/e66b5a58-fa53-4070-a5b7-7b769b64cf73" />
 ## 6.2 Implementation Challenges
 ...
 ## 6.3 Code Samples
