@@ -1,6 +1,6 @@
 # 1. Final Artifacts
 ## 1.1 Final Abstract
-[Abstract]...
+Our project, The Virtual Classroom, aims to provide teachers in training with an easy, accessible, and interactive way to practice giving a lesson. Many young and inexperienced teachers are seeking ways to improve their teaching abilities, outside of the opportunities they may receive in their schooling or other teaching pathways. This project simulates a classroom environment using voice recognition and artificial intelligence. The teacher is able to practice their lesson while receiving real time interactions from an AI-powered "student." This student responds to teachers’ prompts and asks and answers questions. The student's behavior and speech adjust based on the user-selected grade level and language, offering flexible and diverse practice scenarios. After the mock lesson is complete, a transcript is created and the teacher is provided with an AI-generated report analyzing their teaching performance and giving them areas to improve upon.
 
 ## 1.2 Final Poster
 [Poster]...
