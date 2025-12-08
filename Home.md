@@ -9,7 +9,7 @@ https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92
 https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/lightning-talk/TheVirtualClassroom_LightningTalk.pptx
 
 ## 1.4 Project Management
-[Project Management](https://github.com/orgs/CSC4790-Fall2024-Org/projects/12)
+https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
 
 ## 1.5 Final Demo Video
 [Demo Video]...
