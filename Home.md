@@ -79,7 +79,18 @@ pull request that merged in the initial API connection the OpenAI realtime API
 
 
 ## 6.4 User Interface
-[Photos of user interface]...
+Home Page
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/6b3bccc6-2f60-43cd-b392-b8bd2e25c49a" />
+
+Login Page
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/01b5360f-28c0-4b7d-8559-f46ecd89b5b9" />
+
+Profile Page
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/414656a5-e62f-4b79-846b-2a42819a7385" />
+
+Classroom page
+<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/1bb3484f-3b8b-4f00-a960-b3a0f2b1ac14" />
+
 
 # 7. Testing
 ## 7.1 Test Scenarios
