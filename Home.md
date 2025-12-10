@@ -80,7 +80,7 @@ pull request that merged in the initial API connection the OpenAI realtime API
 
 ## 6.4 User Interface
 Home Page
-<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/6b3bccc6-2f60-43cd-b392-b8bd2e25c49a" />
+<img width="5000" height="1800" alt="image" src="https://github.com/user-attachments/assets/6b3bccc6-2f60-43cd-b392-b8bd2e25c49a" />
 
 Login Page
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/01b5360f-28c0-4b7d-8559-f46ecd89b5b9" />
