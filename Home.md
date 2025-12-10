@@ -79,7 +79,7 @@ pull request that merged in the initial API connection the OpenAI realtime API
 
 
 ## 6.4 User Interface
-[images] (https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/wiki/Release-3-Screenshots-(Working-Path))
+[UI screenshots](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/wiki/Release-3-Screenshots-(Working-Path))
 
 # 7. Testing
 ## 7.1 Test Scenarios
