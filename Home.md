@@ -71,10 +71,12 @@ Another code snippet that is important is the Venmo link generation:
 [Alpha Tests](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/wiki/Alpha-Test-Results)
 
 ## 7.3 Known Issues
-[Radio button bug]...
-[Fake item generation bug]...
+[Classroom Page Access Bug](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/issues/79)
+[Recordings Disappearing Bug](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/issues/77)
+[Profile Picture Max Size Bug](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/issues/76)
+
 # 8. Future Plans
-...
+Like we mentioned in our scope adjustments section of the report, we began this project with a lot of ambitious goals. We believe it would be cool to see all of our initial creativity and ideas to be fully developed in our application. For this reason, we plan to continue on this in our spare time as a hobby project. Some of our future plans for the project would be to add multiple AI students and to allow teachers to upload class materials that the AI can interact with, such as slideshows or worksheets. It would also be interesting to add a grade along with the teacher's feedback report. For example, if a teacher presented their lesson well would receive their detailed feedback as well as an A grade. This would make analyzing progress over time much easier.
 
 # 9. Project Retrospective
 ## 9.1 Reflection
