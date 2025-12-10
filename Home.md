@@ -40,7 +40,7 @@ The first risk we face is that the real-time API does not integrate well with ou
 For our final design diagram, we updated our initial marketecture to reflect the updates we've made to our project throughout the semester. Our diagram displays how the Virtual Classroom web application integrates its core pages, features, and components to deliver an immersive classroom experience. The application begins with the user navigating between the Home, Login, Classroom, and Profile pages in our React frontend, which also sends session requests, audio data, and user inputs to our backend hosted through Firebase. The backend manages user authentication, stores recorded lessons, generated transcripts and feedback reports, and user information in Firestore. It also assists in the connection to the ChatGPT OpenAI Realtime API. During a lesson, the backend generates the required routing logic, allowing the model to receive the user's audio, generate the AI-student's responses, and return them to the frontend for real-time interaction. When the lesson is over, the backend saves the transcript and feedback report to the database so users can review their performance. 
 
 ## 5.2 Design Diagram
-
+[Diagram](url)
 
 # 6. Implementation
 ## 6.1 Development Environment
