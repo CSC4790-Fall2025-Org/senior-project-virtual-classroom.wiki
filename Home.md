@@ -68,7 +68,7 @@ Another code snippet that is important is the Venmo link generation:
 [Test Scenarios](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/wiki/Test-Log)
 
 ## 7.2 Alpha Test Results
-[Alpha Tests]...
+[Alpha Tests](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/wiki/Alpha-Test-Results)
 
 ## 7.3 Known Issues
 [Radio button bug]...
