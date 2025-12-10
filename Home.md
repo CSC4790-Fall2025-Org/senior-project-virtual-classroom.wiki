@@ -49,7 +49,6 @@ For our final design diagram, we updated our initial marketecture to reflect the
 ## 6.2 Implementation Challenges
 Early in the project, one of the biggest technical obstacles we faced was getting the OpenAI Realtime API to function reliably within our application. Even once we had got it working as we added additional APIs to do transcription and report generation. Another issue we had was with our AI Early versions of the AI student felt very robotic and often did not even act as a student. The tone, pacing, and phrasing didn’t resemble real classroom interactions, which reduced the usefulness of the simulation. This is why we added detailed AI prompting and allowed the user to change the grade level for a more realistic student interaction.
 
-...
 ## 6.3 Code Samples
 Code used to prompt the AI based on the selected grade level
 
