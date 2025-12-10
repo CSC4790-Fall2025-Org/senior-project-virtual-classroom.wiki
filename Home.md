@@ -30,7 +30,7 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
 Wireframe: https://www.figma.com/proto/yxi88rdHrcXVbGuYMvlosV/The-Virtual-Classroom?node-id=15-78&t=tGTxs6meuI7i5cah-1
 
 # 3. Scope Adjustments
-...
+At the beginning of the semester, we were extremely ambitious in our goals for this project, but, as soon learned, there was just not enough time to get everything done. There were two major decisions we made in terms of cutting back our scope. First, we decided to give up on our initial idea to allow the user to upload lesson plans and other supporting materials before beginning the lesson with the AI student. This would have been an interesting and helpful feature to include, but we decided that it would be more valuable for us to spend our time ensuring that the interaction with the AI student was fully functional. The real-time interaction with an AI student was set out as the main capability of our application, so we felt it was a better source of our efforts. The second decision we made was to give up on creating multiple AI students. We attempted this up until the end of release 3, but we were not satisfied with any of our results. Before our final presentation, we determined that it would be more beneficial to center our focus on perfecting a singular AI student, rather than wasting time on creating multiple AI students. 
 
 # 4. Risks
 [Risks]...
