@@ -47,11 +47,31 @@ For our final design diagram, we updated our initial marketecture to reflect the
 [Tech Stack](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/wiki/Tech-Stack)
 
 ## 6.2 Implementation Challenges
+Early in the project, one of the biggest technical obstacles we faced was getting the OpenAI Realtime API to function reliably within our application. Even once we had got it working as we added additional APIs to do transcription and report generation. Another issue we had was with our AI Early versions of the AI student felt very robotic and often did not even act as a student. The tone, pacing, and phrasing didn’t resemble real classroom interactions, which reduced the usefulness of the simulation. This is why we added detailed AI prompting and allowed the user to change the grade level for a more realistic student interaction.
+
 ...
 ## 6.3 Code Samples
-Prompt engineering was a very important part of our project. This is what we asked Google AI to do with the raw text from Textract:
+Code used to prompt the AI based on the selected grade level
 
-```...
+```
+  // AI student instructions
+  function getStudentInstructions(grade: string, language: string) {
+    const langPrefix = language !== "English" ? `Respond in ${language}. ` : "";
+
+    switch (grade) {
+      case "Elementary":
+        return `${langPrefix}You are an enthusiastic elementary student. Keep answers short and curious.`;
+      case "Middle":
+        return `${langPrefix}You are a middle school student, curious and learning.`;
+      case "High":
+        return `${langPrefix}You are a respectful high school student who thinks critically.`;
+      case "College":
+        return `${langPrefix}You are a college student who speaks thoughtfully.`;
+      default:
+        return `${langPrefix}You are a curious, attentive student. Respond briefly and politely.`;
+    }
+  }
+
 ```
 
 Another code snippet that is important is the Venmo link generation:
