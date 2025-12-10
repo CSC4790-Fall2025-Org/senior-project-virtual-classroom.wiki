@@ -89,7 +89,7 @@ Profile Page
 <img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/414656a5-e62f-4b79-846b-2a42819a7385" />
 
 Classroom page
-<img width="2880" height="1800" alt="image" src="https://github.com/user-attachments/assets/517baf50-a199-4659-b7fc-ba199f3879e3" />
+<img src="https://github.com/user-attachments/assets/517baf50-a199-4659-b7fc-ba199f3879e3" width="600">
 
 # 7. Testing
 ## 7.1 Test Scenarios
