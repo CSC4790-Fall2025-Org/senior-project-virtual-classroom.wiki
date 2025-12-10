@@ -23,7 +23,7 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
 | As a teacher, I want my audio lessons, notes/presentations, and personal information to be encrypted so that my work/info is not made available to the public. | Removed |
 | As a teacher, I want to be able to change the age/grade of the students on the website so that I can tailor my lessons to the correct audience. | Met  |
 | As a teacher, I want to upload lesson plans and other supporting materials before class so that the AI can integrate them into the session. | Deferred: Decided not to focus on this in our scope for this semester. |
-| As a stakeholder, I want to optimize the storage of lesson recordings so that cost and efficiency remain manageable | Removed |
+| As a stakeholder, I want to optimize the storage of lesson recordings so that cost and efficiency remain manageable. | Removed |
 
 ## 2.2 Requirements Analysis Artifact
 [Interview with Stakeholder]...
