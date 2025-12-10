@@ -1,5 +1,5 @@
 Test ID | Test Scenario | 10/27/25 | 10/29/25 | 10/31/25 | 11/03/25 | 11/07/25 | 11/10/25 | 11/13/25 | 11/15/25 | Current Status
--- | -- | -- | -- | -- | -- | -- | -- | -- | --
+-- | -- | -- | -- | -- | -- | -- | -- | -- | -- | --
 1 | Login | Pass | Pass | Pass | Pass | Pass | Pass | Pass | Pass | Pass
 2 | Logout | Pass | Pass | Pass | Pass | Pass | Pass | Pass | Pass | Pass
 3 | Realtime API Connection (check console) | Pass | Pass | Pass | Pass | Pass | Pass | Pass | Pass | Pass
