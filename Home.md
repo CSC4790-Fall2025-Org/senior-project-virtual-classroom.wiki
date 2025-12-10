@@ -27,7 +27,7 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
 | As a teacher, I want to record my lessons and have them stored on the app so I can see the improvements I am making over time. | Met |
 
 ## 2.2 Requirements Analysis Artifact
-[Interview with Stakeholder]...
+Wireframe: https://www.figma.com/proto/yxi88rdHrcXVbGuYMvlosV/The-Virtual-Classroom?node-id=15-78&t=tGTxs6meuI7i5cah-1
 
 # 3. Scope Adjustments
 ...
