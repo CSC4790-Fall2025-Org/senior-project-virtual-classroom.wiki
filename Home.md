@@ -74,8 +74,8 @@ Code used to prompt the AI based on the selected grade level
 
 ```
 
-pull request that merged in the initial API connection the OpenAI realtime API <br>
-[pull request](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/pull/37)
+PR to create the initial API connection with the OpenAI realtime API <br>
+[Pull Request](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/pull/37)
 
 
 ## 6.4 User Interface
