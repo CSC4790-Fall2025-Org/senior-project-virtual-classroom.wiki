@@ -19,11 +19,12 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
 | User Story | Status |
 |------------------|------------------|
 | As a teacher, I want to have real-time feedback/questions from students during the lesson so that it mimics an actual classroom environment. | Met *Shallow Trench   |
-| As a teacher, I want to record my lessons and receive a graded report at the end so that I know what to improve on. | Modified: Feedback report is generated, but it is not "graded." |
+| As a teacher, I want to receive a graded report at the end of a lesson so that I know what to improve on. | Modified: Feedback report is generated, but it is not "graded." |
 | As a teacher, I want my audio lessons, notes/presentations, and personal information to be encrypted so that my work/info is not made available to the public. | Removed |
 | As a teacher, I want to be able to change the age/grade of the students on the website so that I can tailor my lessons to the correct audience. | Met  |
 | As a teacher, I want to upload lesson plans and other supporting materials before class so that the AI can integrate them into the session. | Deferred: Decided not to focus on this in our scope for this semester. |
 | As a stakeholder, I want to optimize the storage of lesson recordings so that cost and efficiency remain manageable. | Removed |
+| As a teacher, I want to record my lessons and have them stored on the app so I can see the improvements I am making over time. | Met |
 
 ## 2.2 Requirements Analysis Artifact
 [Interview with Stakeholder]...
