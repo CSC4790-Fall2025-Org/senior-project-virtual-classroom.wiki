@@ -3,13 +3,13 @@
 Our project, The Virtual Classroom, aims to provide teachers in training with an easy, accessible, and interactive way to practice giving a lesson. Many young and inexperienced teachers are seeking ways to improve their teaching abilities, outside of the opportunities they may receive in their schooling or other teaching pathways. This project simulates a classroom environment using voice recognition and artificial intelligence. The teacher is able to practice their lesson while receiving real time interactions from an AI-powered "student." This student responds to teachers’ prompts and asks and answers questions. The student's behavior and speech adjust based on the user-selected grade level and language, offering flexible and diverse practice scenarios. After the mock lesson is complete, a transcript is created and the teacher is provided with an AI-generated report analyzing their teaching performance and giving them areas to improve upon.
 
 ## 1.2 Final Poster
-https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/poster/TheVirtualClassroom_Poster.jpg
+[Poster](https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/poster/TheVirtualClassroom_Poster.jpg)
 
 ## 1.3 Lightning Talk
-https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/lightning-talk/TheVirtualClassroom_LightningTalk.pptx
+[Lightning Talk](https://github.com/CSC4790-Fall2025-Org/final-presentation-2025/blob/3bae60ffc92abdeebcf6455bb315481c947a9ec5/lightning-talk/TheVirtualClassroom_LightningTalk.pptx)
 
 ## 1.4 Project Management
-https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
+[Project Management](https://github.com/orgs/CSC4790-Fall2025-Org/projects/17)
 
 ## 1.5 Final Demo Video
 [Demo Video]...
@@ -27,13 +27,13 @@ https://github.com/orgs/CSC4790-Fall2025-Org/projects/17
 | As a teacher, I want to record my lessons and have them stored on the app so I can see the improvements I am making over time. | Met |
 
 ## 2.2 Requirements Analysis Artifact
-Wireframe: https://www.figma.com/proto/yxi88rdHrcXVbGuYMvlosV/The-Virtual-Classroom?node-id=15-78&t=tGTxs6meuI7i5cah-1
+[Wireframe](https://www.figma.com/proto/yxi88rdHrcXVbGuYMvlosV/The-Virtual-Classroom?node-id=15-78&t=tGTxs6meuI7i5cah-1)
 
 # 3. Scope Adjustments
 At the beginning of the semester, we were extremely ambitious in our goals for this project, but, as we soon learned, there was just not enough time to get everything done. There were two major decisions we made in terms of cutting back our scope. First, we decided to give up on our initial idea to allow the user to upload lesson plans and other supporting materials before beginning the lesson with the AI student. This would have been an interesting and helpful feature to include, but we decided that it would be more valuable for us to spend our time ensuring that the interaction with the AI student was fully functional. The real-time interaction with an AI student was set out as the main capability of our application, so we felt it was a better source of our efforts. The second decision we made was to give up on creating multiple AI students. We attempted this up until the end of release 3, but we were not satisfied with any of our results. Before our final presentation, we determined that it would be more beneficial to center our focus on perfecting a singular AI student, rather than wasting time on creating multiple AI students. 
 
 # 4. Risks
-The first risk we face is that the real-time API does not integrate well with our chosen tech stack. We have done research to see that OpenAI Realtime API seems like a great fit for our goals and tech stack. We plan to first create a proof of concept to demonstrate the AI works as we have intended it to before we start to work on the other features. This will help us to minimize any wasted work if we need to change the API or tech stack we are using. Another possible risk is with the storage of our audio files. We anticipate that these audio files will be too large to store in firebase, so we intend to compress these files before we store them. We also plan to set limitations on the video length and file size to ensure we do not run into any issues with storage. From the perspective of our users, there may be a concern of security when recording their lessons and having access to their teaching materials. We plan to make security a priority from the start and make it clear to the users their data is secure to alleviate these concerns. We have plans to encrypt any files that are stored and transfer files between or front-end to the back end securely. A final potential risk is that we are not able to accomplish all of our intended features in the short time frame of this project. We have already declared the key, shallow-trench of our application. We have a clear priority of our features so we know what to focus on in order to create a fully functional and complete application.
+[Risks](url)
 
 # 5. Design
 ## 5.1 Design Narrative
@@ -44,9 +44,7 @@ For our final design diagram, we updated our initial marketecture to reflect the
 
 # 6. Implementation
 ## 6.1 Development Environment
-React, Tailwind CSS , Chatgpt API,Firebase
-
-<img width="165" height="165" alt="Screenshot 2025-12-08 at 12 34 43 PM" src="https://github.com/user-attachments/assets/e66b5a58-fa53-4070-a5b7-7b769b64cf73" />
+[Tech Stack](https://github.com/CSC4790-Fall2025-Org/senior-project-virtual-classroom/wiki/Tech-Stack)
 
 ## 6.2 Implementation Challenges
 ...
