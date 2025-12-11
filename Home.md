@@ -12,7 +12,7 @@ Our project, The Virtual Classroom, aims to provide teachers in training with an
 [Project Management](https://github.com/orgs/CSC4790-Fall2025-Org/projects/17)
 
 ## 1.5 Final Demo Video
-[Demo Video]...
+[Demo Video](https://villanova-my.sharepoint.com/:v:/r/personal/koberm01_villanova_edu/Documents/2025%20Senior%20Projects/9-Virtual%20Classroom/TheVirtualClassroom_FinalDemo%20-%20Made%20with%20Clipchamp.mp4?csf=1&web=1&e=x7gt2d)
 
 # 2. Requirements
 ## 2.1 Key User Stories
